@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cl1oi6tyaykoj"]
+
+[ext_resource type="PackedScene" uid="uid://c1x6tkwm0d1to" path="res://Assets/GLTF format/bathroomMirror.glb" id="1_7jqyj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc63w"]
+size = Vector3(0.9, 1.3, 0.4)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=666462141]
+
+[node name="bathroomMirror" parent="." unique_id=1159263618 instance=ExtResource("1_7jqyj")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=364432584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0.65, 0)
+shape = SubResource("BoxShape3D_jc63w")

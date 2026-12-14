@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://cjb1hpg24hmpa"]
+
+[ext_resource type="Script" uid="uid://c5np0vgl0li2r" path="res://Weapons/vacuum.gd" id="1_pj0ng"]
+[ext_resource type="PackedScene" uid="uid://cxko13bfwais0" path="res://Assets/Vacuum Cleaner by Zoe XR - 1_kdZRnuCo8.glb" id="2_tvi81"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7h7mn"]
+radius = 5.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ajqe"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_uj04i"]
+particle_flag_align_y = true
+emission_shape_offset = Vector3(0, 5, 0)
+emission_shape = 6
+emission_ring_axis = Vector3(0, 999, 1)
+emission_ring_height = 0.1
+emission_ring_radius = 5.0
+emission_ring_inner_radius = 0.0
+emission_ring_cone_angle = 90.0
+spread = 0.0
+gravity = Vector3(0, 0, 0)
+radial_accel_min = -200.0
+radial_accel_max = -200.0
+tangential_accel_min = -2.2351742e-06
+tangential_accel_max = -2.2351742e-06
+
+[sub_resource type="BoxMesh" id="BoxMesh_e7xnp"]
+size = Vector3(0.03, 3, 0.03)
+
+[node name="Node3D" type="Node3D" unique_id=2146900845]
+script = ExtResource("1_pj0ng")
+
+[node name="Vacuum Cleaner by Zoe XR - 1_kdZRnuCo8" parent="." unique_id=424839494 instance=ExtResource("2_tvi81")]
+transform = Transform3D(4.371139e-08, -3.821371e-15, 1, -8.742278e-08, -1, 0, 1, -8.742278e-08, -4.371139e-08, 0, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=936570616]
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=731635336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.4, 0)
+shape = SubResource("SphereShape3D_7h7mn")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1452911584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, 0.2)
+material_override = SubResource("StandardMaterial3D_3ajqe")
+amount = 30
+lifetime = 0.13
+process_material = SubResource("ParticleProcessMaterial_uj04i")
+draw_pass_1 = SubResource("BoxMesh_e7xnp")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]

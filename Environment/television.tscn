@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b423im017ip2a"]
+
+[ext_resource type="PackedScene" uid="uid://d2qsj46l14amr" path="res://Assets/GLTF format/televisionModern.glb" id="1_w8aqm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc63w"]
+size = Vector3(2, 1.4, 0.3)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1696287727]
+
+[node name="televisionModern" parent="." unique_id=401083352 instance=ExtResource("1_w8aqm")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1827011783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("BoxShape3D_jc63w")

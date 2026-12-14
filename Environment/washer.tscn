@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bmhsvoc23oh7p"]
+
+[ext_resource type="PackedScene" uid="uid://b3u4064wn0ybg" path="res://Assets/GLTF format/washer.glb" id="1_twn3n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(1.2, 1.4, 1)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1284347465]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1616508945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.7, -0.5)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="washer" parent="." unique_id=487181717 instance=ExtResource("1_twn3n")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

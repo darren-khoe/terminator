@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://05hju01nsse1"]
+
+[ext_resource type="PackedScene" uid="uid://bcu307r70e32h" path="res://Assets/GLTF format/desk.glb" id="1_t7yyj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_75buv"]
+size = Vector3(2.1, 1.2, 1.2)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=771406485]
+collision_mask = 7
+
+[node name="desk" parent="." unique_id=1291674196 instance=ExtResource("1_t7yyj")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1710632573]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 1.45, 0.76, -0.75)
+shape = SubResource("BoxShape3D_75buv")

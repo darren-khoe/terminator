@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bnf6wmn7x5ghg"]
+
+[ext_resource type="PackedScene" uid="uid://v3sijvrru1x" path="res://Assets/GLTF format/coatRack.glb" id="1_rf21v"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mxd2g"]
+size = Vector3(2.6, 0.8, 0.4)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=417047638]
+collision_layer = 7
+
+[node name="coatRack" parent="." unique_id=744997565 instance=ExtResource("1_rf21v")]
+transform = Transform3D(6, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1844664306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0.4, -0.2)
+shape = SubResource("BoxShape3D_mxd2g")

@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bki0d814o0kra"]
+
+[ext_resource type="Script" uid="uid://btjilgyxagjoc" path="res://main_menu.gd" id="1_ftydy"]
+[ext_resource type="FontFile" uid="uid://dh0bs4c7knl65" path="res://OpenType (.otf)/Kaph-Regular.otf" id="2_87ipw"]
+
+[node name="Node3D" type="Node3D" unique_id=562809187]
+script = ExtResource("1_ftydy")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=872015246]
+current = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=682488535]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=61249698]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Control" unique_id=1226973858]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -406.0
+offset_top = -224.0
+offset_right = 406.0
+offset_bottom = -109.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_rotation = 0.05235988
+theme_override_colors/font_color = Color(0.9516775, 0.49519974, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.4875009, 0.8609141, 1)
+theme_override_constants/shadow_offset_y = 50
+theme_override_constants/outline_size = 30
+theme_override_fonts/font = ExtResource("2_87ipw")
+theme_override_font_sizes/font_size = 100
+text = "TERMINATOR"
+
+[node name="Button" type="Button" parent="CanvasLayer/Control" unique_id=1262839437]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -136.5
+offset_top = 26.0
+offset_right = 136.5
+offset_bottom = 117.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_hover_color = Color(0.864966, 0.5037742, 0.17061126, 1)
+theme_override_fonts/font = ExtResource("2_87ipw")
+theme_override_font_sizes/font_size = 60
+text = "PLAY"
+
+[connection signal="pressed" from="CanvasLayer/Control/Button" to="." method="_on_button_pressed"]

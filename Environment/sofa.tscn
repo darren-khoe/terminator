@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://tpxt7fjae8r1"]
+
+[ext_resource type="PackedScene" uid="uid://c10o3qkavjgfh" path="res://Assets/GLTF format/loungeSofa.glb" id="1_64a6s"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(2.8, 1, 1.2)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=75534233]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2103201941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45, 0.5, -0.65)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="loungeSofa" parent="." unique_id=313082719 instance=ExtResource("1_64a6s")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

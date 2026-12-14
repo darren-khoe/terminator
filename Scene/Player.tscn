@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://b3brmi1itro86"]
+
+[ext_resource type="Script" uid="uid://dh0ru22uhdow4" path="res://Scene/player.gd" id="1_6l3be"]
+[ext_resource type="PackedScene" uid="uid://cjb1hpg24hmpa" path="res://Weapons/Vacuum.tscn" id="2_3eeal"]
+[ext_resource type="Script" uid="uid://4ohhgxtts6rm" path="res://Weapons/weaponmanager.gd" id="2_mud5u"]
+[ext_resource type="PackedScene" uid="uid://coju3uru7rrg" path="res://Weapons/gun.tscn" id="3_jvxg0"]
+[ext_resource type="PackedScene" uid="uid://x36o3410annh" path="res://Weapons/unarmed.tscn" id="5_fvocf"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uj04i"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_uj04i"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=529651700]
+collision_layer = 2
+script = ExtResource("1_6l3be")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=596246864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_uj04i")
+
+[node name="Head" type="Node3D" parent="." unique_id=1146062914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=1819030766]
+
+[node name="RayCast3D" type="RayCast3D" parent="Head/Camera3D" unique_id=1747347557]
+target_position = Vector3(0, 0, -3)
+
+[node name="Marker3D" type="Marker3D" parent="Head/Camera3D" unique_id=1787204805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="Weaponmanager" type="Node3D" parent="Head/Camera3D" unique_id=1592083465]
+script = ExtResource("2_mud5u")
+
+[node name="Vacuum" parent="Head/Camera3D/Weaponmanager" unique_id=2146900845 instance=ExtResource("2_3eeal")]
+transform = Transform3D(1, 0, 0, 0, -0.34202012, 0.9396926, 0, -0.9396926, -0.34202012, 0.7, -0.5, -1)
+
+[node name="Gun" parent="Head/Camera3D/Weaponmanager" unique_id=1112960741 instance=ExtResource("3_jvxg0")]
+transform = Transform3D(1, 0, -1.7484555e-07, 0, 1, 0, 1.7484555e-07, 0, 1, 0.8, -0.8, -1)
+
+[node name="Unarmed" parent="Head/Camera3D/Weaponmanager" unique_id=1213638641 instance=ExtResource("5_fvocf")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2014760243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_uj04i")

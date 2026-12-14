@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ybsbyvnp7ysk"]
+
+[ext_resource type="Script" uid="uid://dyrdg34070570" path="res://Environment/ceiling_fan.gd" id="1_v22he"]
+[ext_resource type="PackedScene" uid="uid://bwmmpipdrbr8t" path="res://Assets/GLTF format/ceilingFan.glb" id="1_v74d1"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7h7mn"]
+height = 1.0
+radius = 2.2
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1281097788]
+script = ExtResource("1_v22he")
+
+[node name="ceilingFan" parent="." unique_id=1118223965 instance=ExtResource("1_v74d1")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1961496168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("CylinderShape3D_7h7mn")

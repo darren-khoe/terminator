@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bj6hfdssk744g"]
+
+[ext_resource type="PackedScene" uid="uid://c18yr577aebru" path="res://Assets/GLTF format/bathtub.glb" id="1_u4val"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc63w"]
+size = Vector3(3.6, 1, 1.6)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1812234636]
+collision_mask = 7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1508926905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 0.5, -0.8)
+shape = SubResource("BoxShape3D_jc63w")
+
+[node name="bathtub" parent="." unique_id=376848600 instance=ExtResource("1_u4val")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

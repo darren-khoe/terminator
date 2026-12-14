@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://xu0kcdwjtaej"]
+
+[ext_resource type="PackedScene" uid="uid://2rykemkrsg8y" path="res://Assets/GLTF format/kitchenCabinetCornerRound.glb" id="1_ffwnx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(1.3, 1.28, 1.3)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1567249581]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2090742987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0.64, -0.65)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="kitchenCabinetCornerRound" parent="." unique_id=202739997 instance=ExtResource("1_ffwnx")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

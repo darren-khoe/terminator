@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://diytc26pbp0q2"]
+
+[ext_resource type="PackedScene" uid="uid://gsbwei5u5cb4" path="res://Assets/GLTF format/toiletSquare.glb" id="1_05ojj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc63w"]
+size = Vector3(0.9, 1.4, 1.2)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1709864355]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1408271001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0.7, -0.6)
+shape = SubResource("BoxShape3D_jc63w")
+
+[node name="toiletSquare" parent="." unique_id=2103415802 instance=ExtResource("1_05ojj")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

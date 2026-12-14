@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bjlfdqiyov47y"]
+
+[ext_resource type="PackedScene" uid="uid://u50xc6f7kdi0" path="res://Assets/GLTF format/bookcaseClosedWide.glb" id="1_0hrh7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(2.4, 2.38, 0.76)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1981311953]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1300097900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 1.19, -0.38)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="bookcaseClosedWide" parent="." unique_id=219041869 instance=ExtResource("1_0hrh7")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

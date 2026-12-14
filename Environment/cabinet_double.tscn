@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cw7ipi3fnsr2m"]
+
+[ext_resource type="PackedScene" uid="uid://bvrxcqpnkba4b" path="res://Assets/GLTF format/cabinetBed.glb" id="1_nue1o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(2, 0.9, 1)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1505143942]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=450233864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.45, -0.5)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=743499933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.45, -0.5)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="cabinetBed" parent="." unique_id=872189853 instance=ExtResource("1_nue1o")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[node name="cabinetBed2" parent="." unique_id=1073372367 instance=ExtResource("1_nue1o")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0.978156, 0, 0)

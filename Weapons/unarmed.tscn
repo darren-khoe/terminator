@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://x36o3410annh"]
+
+[ext_resource type="Script" uid="uid://bg514ruluw3yb" path="res://Weapons/unarmed.gd" id="1_peeu8"]
+
+[node name="Node3D" type="Node3D" unique_id=1213638641]
+script = ExtResource("1_peeu8")

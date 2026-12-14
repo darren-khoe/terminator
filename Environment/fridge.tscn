@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c5fogjq6w01sr"]
+
+[ext_resource type="PackedScene" uid="uid://bvndusuhqg6pn" path="res://Assets/GLTF format/kitchenFridgeLarge.glb" id="1_44o21"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(1.58, 2.7, 1)
+
+[node name="StaticBody3D" type="RigidBody3D" unique_id=1876712565]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1413853582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79, 1.35, -0.5)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="kitchenFridgeLarge" parent="." unique_id=468109958 instance=ExtResource("1_44o21")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

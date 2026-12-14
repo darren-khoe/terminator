@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bmfqfqxec5cw3"]
+
+[ext_resource type="PackedScene" uid="uid://f3dm2ac1c2dp" path="res://Assets/GLTF format/cabinetTelevision.glb" id="1_r7kxa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(3.2, 1.2, 1)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=830582836]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1000553553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 0.6, -0.5)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="cabinetTelevision" parent="." unique_id=1532302801 instance=ExtResource("1_r7kxa")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dpsni0e40x2b2"]
+
+[ext_resource type="PackedScene" uid="uid://c4m744m3yvj87" path="res://Assets/GLTF format/floorFull.glb" id="1_ins1f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p5viw"]
+size = Vector3(1, 0.05, 1)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=2117750359]
+collision_mask = 15
+
+[node name="floorFull" parent="." unique_id=1859577464 instance=ExtResource("1_ins1f")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=432496162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.025, -0.5)
+shape = SubResource("BoxShape3D_p5viw")

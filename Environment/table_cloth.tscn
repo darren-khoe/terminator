@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bjae0up85h21k"]
+
+[ext_resource type="PackedScene" uid="uid://brdmk0x03i8ds" path="res://Assets/GLTF format/tableCloth.glb" id="1_lo1ye"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(2.5, 0.98, 1.36)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1910059525]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1086281516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.49, -0.68)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="tableCloth" parent="." unique_id=975064877 instance=ExtResource("1_lo1ye")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

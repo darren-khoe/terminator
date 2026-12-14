@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bp0qqnm78tqe5"]
+
+[ext_resource type="Script" uid="uid://dq2adpk4ga4wb" path="res://Scene/pestspawner.gd" id="1_8bcxt"]
+
+[node name="Pestspawner" type="Node3D" unique_id=1653867032]
+script = ExtResource("1_8bcxt")
+
+[connection signal="pest_removed" from="." to="." method="_on_pest_removed"]

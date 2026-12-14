@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c4yrw1mku1mfk"]
+
+[ext_resource type="PackedScene" uid="uid://7kus6cwmyf1h" path="res://Assets/GLTF format/plantSmall3.glb" id="1_s6b4e"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc63w"]
+size = Vector3(0.5, 0.8, 0.5)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=823521777]
+
+[node name="plantSmall3" parent="." unique_id=3612530 instance=ExtResource("1_s6b4e")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1591443480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+shape = SubResource("BoxShape3D_jc63w")

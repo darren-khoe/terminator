@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b1xfepebtj8s"]
+
+[ext_resource type="PackedScene" uid="uid://r1ny2t2fr7t8" path="res://Assets/GLTF format/wallWindow.glb" id="1_p5nwn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc63w"]
+size = Vector3(5, 4, 1)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=806229822]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=924880142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 2, -0.5)
+shape = SubResource("BoxShape3D_jc63w")
+
+[node name="wallWindow" parent="." unique_id=720959459 instance=ExtResource("1_p5nwn")]
+transform = Transform3D(5, 0, 0, 0, 3.08, 0, 0, 0, 20, 0, 0, 0)

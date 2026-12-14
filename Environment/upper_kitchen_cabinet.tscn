@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cvqplbnw8w35u"]
+
+[ext_resource type="PackedScene" uid="uid://cfc8slyw41ga5" path="res://Assets/GLTF format/kitchenCabinetUpper.glb" id="1_tawlb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(1.28, 1.2, 0.6)
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1533940543]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1173388222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.64, 0.6, -0.3)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="kitchenCabinetUpper" parent="." unique_id=763631080 instance=ExtResource("1_tawlb")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cvcbuihgi33mq"]
+
+[ext_resource type="PackedScene" uid="uid://dq1lw6ykua88v" path="res://Assets/GLTF format/chairDesk.glb" id="1_5he8v"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_jc63w"]
+points = PackedVector3Array(1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 1, 0, -1, 0, 0, -1, 1, 1.8, -1, 0, 1.8, -1)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=480807214]
+collision_mask = 7
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1097227060]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_jc63w")
+
+[node name="chairDesk" parent="." unique_id=1443060958 instance=ExtResource("1_5he8v")]
+transform = Transform3D(3.6, 0, 0, 0, 3.6, 0, 0, 0, 3.6, 0, 0, 0)

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cfesthon2fiqd"]
+
+[ext_resource type="PackedScene" uid="uid://b6uwxy4fo1tte" path="res://Assets/GLTF format/kitchenCoffeeMachine.glb" id="1_88s73"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uj04i"]
+size = Vector3(0.5, 0.6, 0.6)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=1136656679]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=141145956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.3, -0.4)
+shape = SubResource("BoxShape3D_uj04i")
+
+[node name="kitchenCoffeeMachine" parent="." unique_id=1862850639 instance=ExtResource("1_88s73")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
